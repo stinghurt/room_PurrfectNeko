@@ -13,7 +13,7 @@ const displayRooms = computed(() => {
       <div class="lg:w-1/2 space-y-8">
         <h2 class="text-4xl font-heading font-semibold text-primary">The Sanctuary</h2>
         <p class="text-lg text-ink-charcoal leading-relaxed">
-          Our rooms are designed to provide the ultimate comfort and security for your cat. With ample vertical space, cozy hiding spots, and natural light, every detail is tailored to feline instincts and preferences.
+          Our room is designed to provide the ultimate comfort and security for your cat. With ample vertical space, cozy hiding spots, and natural light, every detail is tailored to feline instincts and preferences.
         </p>
         <ul class="space-y-4">
           <li class="flex items-center gap-4 text-ink-charcoal">
@@ -21,7 +21,7 @@ const displayRooms = computed(() => {
                <!-- Icon placeholder -->
                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
             </div>
-            <span class="text-lg">Spacious Multi-Level Enclosures</span>
+            <span class="text-lg">Spacious Multi-Level Enclosure</span>
           </li>
           <li class="flex items-center gap-4 text-ink-charcoal">
             <div class="w-10 h-10 rounded-full bg-cream-base flex items-center justify-center text-amber-glow">
