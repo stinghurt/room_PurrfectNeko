@@ -3,6 +3,9 @@ import HomeView from '../views/HomeView.vue'
 import AboutView from '../views/AboutView.vue'
 import BookingView from '../views/BookingView.vue'
 import ContactView from '../views/ContactView.vue'
+import PricingView from '../views/PricingView.vue'
+import PoliciesView from '../views/PoliciesView.vue'
+import RequirementsView from '../views/RequirementsView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -16,6 +19,21 @@ const router = createRouter({
       path: '/about',
       name: 'about',
       component: AboutView
+    },
+    {
+      path: '/pricing',
+      name: 'pricing',
+      component: PricingView
+    },
+    {
+      path: '/policies',
+      name: 'policies',
+      component: PoliciesView
+    },
+    {
+      path: '/requirements',
+      name: 'requirements',
+      component: RequirementsView
     },
     {
       path: '/booking',

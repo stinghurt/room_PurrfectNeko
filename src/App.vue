@@ -12,11 +12,12 @@ import PawLogo from './components/PawLogo.vue'
           <PawLogo class="group-hover:scale-110 transition-transform duration-300" />
           <span class="font-heading font-bold text-xl text-primary tracking-tight">The Purffect Room</span>
         </router-link>
-        <nav class="hidden md:flex gap-8">
-          <router-link to="/about" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors">About Us</router-link>
-          <router-link to="/#room" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors">The Room</router-link>
-          <router-link to="/#guests" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors">Our Guests</router-link>
-          <router-link to="/contact" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors">Contact</router-link>
+        <nav class="hidden md:flex gap-6 lg:gap-8">
+          <router-link to="/about" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors whitespace-nowrap">About</router-link>
+          <router-link to="/pricing" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors whitespace-nowrap">Pricing</router-link>
+          <router-link to="/requirements" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors whitespace-nowrap">Requirements</router-link>
+          <router-link to="/policies" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors whitespace-nowrap">Policies</router-link>
+          <router-link to="/contact" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors whitespace-nowrap">Contact</router-link>
         </nav>
         <router-link to="/booking" class="bg-primary text-white px-6 py-2.5 rounded-full font-heading font-semibold hover:bg-amber-glow transition-colors duration-300">
           Book Now
