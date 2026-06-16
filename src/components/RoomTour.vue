@@ -1,5 +1,10 @@
 <script setup>
+import { computed } from 'vue'
 import rooms from '../rooms.json'
+
+const displayRooms = computed(() => {
+  return rooms.filter(r => r.toLowerCase().endsWith('.jpg') || r.toLowerCase().endsWith('.jpeg'))
+})
 </script>
 
 <template>
@@ -33,15 +38,15 @@ import rooms from '../rooms.json'
         </ul>
       </div>
       
-      <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+      <div class="lg:w-1/2 grid grid-cols-2 gap-4" v-if="displayRooms.length >= 4">
         <!-- We use asymmetrical shapes ("Squircle" feel) as per design spec -->
         <div class="space-y-4 pt-8">
-          <img v-if="rooms.length > 0" :src="`/assets/Room/${rooms[0]}`" class="w-full h-64 object-cover rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl shadow-lg border-2 border-white" alt="Cat Room 1" />
-          <img v-if="rooms.length > 1" :src="`/assets/Room/${rooms[1]}`" class="w-full h-48 object-cover rounded-xl shadow-lg border-2 border-white" alt="Cat Room 2" />
+          <img :src="`/assets/Room/${displayRooms[0]}`" class="w-full h-64 object-cover rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl shadow-lg border-2 border-white" alt="Cat Room 1" />
+          <img :src="`/assets/Room/${displayRooms[1]}`" class="w-full h-48 object-cover rounded-xl shadow-lg border-2 border-white" alt="Cat Room 2" />
         </div>
         <div class="space-y-4">
-          <img v-if="rooms.length > 2" :src="`/assets/Room/${rooms[2]}`" class="w-full h-48 object-cover rounded-xl shadow-lg border-2 border-white" alt="Cat Room 3" />
-          <img v-if="rooms.length > 3" :src="`/assets/Room/${rooms[3]}`" class="w-full h-64 object-cover rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl shadow-lg border-2 border-white" alt="Cat Room 4" />
+          <img :src="`/assets/Room/${displayRooms[2]}`" class="w-full h-48 object-cover rounded-xl shadow-lg border-2 border-white" alt="Cat Room 3" />
+          <img :src="`/assets/Room/${displayRooms[3]}`" class="w-full h-64 object-cover rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl shadow-lg border-2 border-white" alt="Cat Room 4" />
         </div>
       </div>
     </div>
