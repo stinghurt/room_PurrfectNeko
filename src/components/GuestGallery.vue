@@ -15,7 +15,7 @@ const displayedGuests = computed(() => {
     <div class="max-w-7xl mx-auto">
       <div class="text-center mb-16">
         <h2 class="text-4xl font-heading font-semibold text-primary mb-4">Our Happy Guests</h2>
-        <p class="text-lg text-ink-charcoal/80 max-w-2xl mx-auto">See some of the wonderful feline friends who have enjoyed their stay at Purrfect Neko.</p>
+        <p class="text-lg text-ink-charcoal/80 max-w-2xl mx-auto">See some of the wonderful feline friends who have enjoyed their stay at The Purffect Room.</p>
       </div>
       
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">

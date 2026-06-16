@@ -10,7 +10,7 @@ import PawLogo from './components/PawLogo.vue'
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <router-link to="/" class="flex items-center gap-3 group">
           <PawLogo class="group-hover:scale-110 transition-transform duration-300" />
-          <span class="font-heading font-bold text-xl text-primary tracking-tight">Purrfect Neko</span>
+          <span class="font-heading font-bold text-xl text-primary tracking-tight">The Purffect Room</span>
         </router-link>
         <nav class="hidden md:flex gap-8">
           <router-link to="/about" class="font-heading font-semibold text-ink-charcoal hover:text-amber-glow transition-colors">About Us</router-link>
@@ -33,9 +33,9 @@ import PawLogo from './components/PawLogo.vue'
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
         <div class="flex items-center gap-3">
           <PawLogo class="w-8 h-8 opacity-70" />
-          <span class="font-heading font-bold text-xl text-primary tracking-tight">Purrfect Neko</span>
+          <span class="font-heading font-bold text-xl text-primary tracking-tight">The Purffect Room</span>
         </div>
-        <p class="text-ink-charcoal/60 font-medium">© 2026 Purrfect Neko Cat Boarding. All rights reserved.</p>
+        <p class="text-ink-charcoal/60 font-medium">© 2026 The Purffect Room Cat Boarding. All rights reserved.</p>
       </div>
     </footer>
   </div>
